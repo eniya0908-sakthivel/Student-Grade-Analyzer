@@ -1,37 +1,39 @@
-# Student Grade Analyzer Using Python
+# Student Grade Analyzer
+A Python-based project that analyzes student academic performance, calculates grades, identifies subject-wise results, and presents performance through visualizations.
 
-## Project Description
-The Student Grade Analyzer is a beginner-friendly Python application that calculates students' academic performance based on their subject marks.
+## Project Versions
 
-## Features
-- Accepts student name and subject details.
-- Stores marks using Python dictionaries.
-- Calculates total and average marks.
-- Assigns grades based on average marks.
-- Determines pass or fail status.
+### 1. Basic Version
+- Accepts student details and subject marks.
+- Calculates total marks, average, and percentage.
+- Assigns an overall grade.
+- Displays pass/fail results.
+- Identifies highest and lowest scoring subjects.
+
+### 2. Advanced Version
+- Supports multiple subjects.
 - Validates marks between 0 and 100.
-- Generates a student performance report.
+- Calculates academic performance and grades.
+- Generates a detailed student performance report.
+- Displays four visualizations:
+  - Subject-wise marks bar chart.
+  - Pass/fail analysis pie chart.
+  - Overall average performance chart.
+  - Subject-wise grade distribution doughnut chart.
 
 ## Technologies Used
 - Python
 - Jupyter Notebook
-- Anaconda
+- Matplotlib
+- NumPy
 
-## Python Concepts Used
-- Variables and Data Types
-- Lists and Dictionaries
-- Conditional Statements
-- Loops
-- Functions
-- Operators
-- Input Validation
+## Project Files
+- `Student_Grade_Analyzer.ipynb` – Basic version.
+- `Student_Grade_Analyzer_Advanced.ipynb` – Advanced version with visualizations.
 
 ## How to Run
-1. Install Anaconda.
-2. Open Jupyter Notebook.
-3. Open `Student_Grade_Analyzer.ipynb`.
-4. Run all cells.
-5. Enter student details and marks to generate the report.
-
-## Project Type
-Beginner Python Internship Project
+1. Download or clone this repository.
+2. Open the notebook using Jupyter Notebook.
+3. Run the cells sequentially.
+4. Enter student details and subject marks.
+5. View the performance report and graphs.
